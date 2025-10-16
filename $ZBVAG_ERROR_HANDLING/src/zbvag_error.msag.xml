@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZBVAG_ERROR</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message class for Exception Demo</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Error Text is a constant!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Error Place holder (&amp;1 )</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Simple error &amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Resumable EXCEPTION.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Resumable after exception, text.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>FM Raise Message &amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>ReTry Exception.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBVAG_ERROR</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>CleanUP Logic</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
